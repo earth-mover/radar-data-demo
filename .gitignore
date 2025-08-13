@@ -1,0 +1,33 @@
+# Development files
+CLAUDE.md
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.venv
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (optional - uncomment if you don't want to commit large data files)
+# *.zarr/
+# *.nc
+# *.h5
+
+# Temporary files
+*.tmp
+*.temp
